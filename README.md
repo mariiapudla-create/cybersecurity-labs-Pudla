@@ -1,2 +1,2 @@
-# cybersecurity-labs-Pudla
+#labs-Pudla
 Lr1-7
