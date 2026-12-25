@@ -35,7 +35,7 @@ cd lab04
 
 Запустіть скрипт:
 
-python3 digital_signature.py
+python3 lab04.py
 
 
 (Після запуску в папці автоматично створяться файли private_key.txt, public_key.txt та document.sig, а в консоль виведуться результати всіх трьох перевірок.)
@@ -43,7 +43,7 @@ python3 digital_signature.py
 Структура папки lab04/
 
 lab04/
-├── digital_signature.py   # Вихідний код системи цифрових підписів
+├── lab04.py   # Вихідний код системи цифрових підписів
 ├── private_key.txt        # Згенерований приватний ключ
 ├── public_key.txt         # Згенерований публічний ключ
 ├── document.sig           # Файл цифрового підпису документа
